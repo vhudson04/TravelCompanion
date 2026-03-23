@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">TravelCompanion</string>
+    <string name="appTitleString">Travel Companion</string>
+    <string name="buttonText">Convert</string>
+    <string name="toConvertString">0</string>
+    <string name="convertedString">Name</string>
+    <string name="resultTextViewString" />
+    <string name="currencyString">Currency</string>
+    <string name="distanceButtonString">Distance</string>
+    <string name="tempButtonString">Temperature</string>
+    <string name="convertingFromText">Converting From:</string>
+    <string name="convertingToText">Converting To:</string>
+</resources>
